@@ -1,0 +1,2 @@
+Spring MVC를 이용하여 수강신청 조회 페이지를 만들었습니다. controller과 service와 view를 이용하였고 filter를 이용하여 누구나 접근하지못하게 즉 권한자만 접근하게 했습니다. filter login form은 spring에서 제공하는 form을 사용했고, jdbc, dbcp, mysql, hibernate-validator, spring-security-config를 받아서 사용하였습니다. 
+기능은 학년/학기별 이수 총학점을 보여주고, 이수 구분 학점내용도 보여주고, 2018년 1학기 수강신청 기능 그리고 수강신청한걸 보여주는 조회기능도 넣었습니다.
